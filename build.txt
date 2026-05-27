@@ -1,0 +1,173 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Could NOT find GTest (missing: GTest_DIR)
+CMake Warning at CMakeLists.txt:78 (find_package):
+  By not providing "Findgflags.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "gflags", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "gflags" (requested
+  version 2.2.2) with any of the following names:
+
+    gflagsConfig.cmake
+    gflags-config.cmake
+
+  Add the installation prefix of "gflags" to CMAKE_PREFIX_PATH or set
+  "gflags_DIR" to a directory containing one of the above files.  If "gflags"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Could NOT find Unwind (missing: Unwind_INCLUDE_DIR Unwind_LIBRARY) 
+-- Looking for C++ include dlfcn.h
+-- Looking for C++ include dlfcn.h - found
+-- Looking for C++ include elf.h
+-- Looking for C++ include elf.h - found
+-- Looking for C++ include glob.h
+-- Looking for C++ include glob.h - found
+-- Looking for C++ include link.h
+-- Looking for C++ include link.h - found
+-- Looking for C++ include pwd.h
+-- Looking for C++ include pwd.h - found
+-- Looking for C++ include sys/exec_elf.h
+-- Looking for C++ include sys/exec_elf.h - not found
+-- Looking for C++ include sys/syscall.h
+-- Looking for C++ include sys/syscall.h - found
+-- Looking for C++ include sys/time.h
+-- Looking for C++ include sys/time.h - found
+-- Looking for C++ include sys/types.h
+-- Looking for C++ include sys/types.h - found
+-- Looking for C++ include sys/utsname.h
+-- Looking for C++ include sys/utsname.h - found
+-- Looking for C++ include sys/wait.h
+-- Looking for C++ include sys/wait.h - found
+-- Looking for C++ include syscall.h
+-- Looking for C++ include syscall.h - found
+-- Looking for C++ include syslog.h
+-- Looking for C++ include syslog.h - found
+-- Looking for C++ include ucontext.h
+-- Looking for C++ include ucontext.h - found
+-- Looking for C++ include unistd.h
+-- Looking for C++ include unistd.h - found
+-- Looking for C++ include stdint.h
+-- Looking for C++ include stdint.h - found
+-- Looking for C++ include stddef.h
+-- Looking for C++ include stddef.h - found
+-- Check size of mode_t
+-- Check size of mode_t - done
+-- Check size of ssize_t
+-- Check size of ssize_t - done
+-- Looking for dladdr
+-- Looking for dladdr - found
+-- Looking for fcntl
+-- Looking for fcntl - found
+-- Looking for posix_fadvise
+-- Looking for posix_fadvise - found
+-- Looking for pread
+-- Looking for pread - found
+-- Looking for pwrite
+-- Looking for pwrite - found
+-- Looking for sigaction
+-- Looking for sigaction - found
+-- Looking for sigaltstack
+-- Looking for sigaltstack - found
+-- Looking for backtrace
+-- Looking for backtrace - found
+-- Looking for backtrace_symbols
+-- Looking for backtrace_symbols - found
+-- Looking for _chsize_s
+-- Looking for _chsize_s - not found
+-- Looking for UnDecorateSymbolName
+-- Looking for UnDecorateSymbolName - not found
+-- Looking for abi::__cxa_demangle
+-- Looking for abi::__cxa_demangle - found
+-- Looking for __argv
+-- Looking for __argv - not found
+-- Looking for getprogname
+-- Looking for getprogname - not found
+-- Looking for program_invocation_short_name
+-- Looking for program_invocation_short_name - found
+-- Performing Test HAVE___PROGNAME
+-- Performing Test HAVE___PROGNAME - Success
+-- Performing Test HAVE_PC_FROM_UCONTEXT_uc_mcontext_gregs_REG_PC
+-- Performing Test HAVE_PC_FROM_UCONTEXT_uc_mcontext_gregs_REG_PC - Failed
+-- Performing Test HAVE_PC_FROM_UCONTEXT_uc_mcontext_gregs_REG_EIP
+-- Performing Test HAVE_PC_FROM_UCONTEXT_uc_mcontext_gregs_REG_EIP - Failed
+-- Performing Test HAVE_PC_FROM_UCONTEXT_uc_mcontext_gregs_REG_RIP
+-- Performing Test HAVE_PC_FROM_UCONTEXT_uc_mcontext_gregs_REG_RIP - Success
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+-- Looking for localtime_r
+-- Looking for localtime_r - found
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Configuring done (8.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/vboxuser/vlad-192/workspace/projects/glog/build
+[  2%] Building CXX object CMakeFiles/glog_internal.dir/src/demangle.cc.o
+[  5%] Building CXX object CMakeFiles/glog_internal.dir/src/flags.cc.o
+[  7%] Building CXX object CMakeFiles/glog_internal.dir/src/logging.cc.o
+[ 10%] Building CXX object CMakeFiles/glog_internal.dir/src/raw_logging.cc.o
+[ 12%] Building CXX object CMakeFiles/glog_internal.dir/src/signalhandler.cc.o
+[ 15%] Building CXX object CMakeFiles/glog_internal.dir/src/stacktrace.cc.o
+[ 17%] Building CXX object CMakeFiles/glog_internal.dir/src/symbolize.cc.o
+[ 20%] Building CXX object CMakeFiles/glog_internal.dir/src/utilities.cc.o
+[ 22%] Building CXX object CMakeFiles/glog_internal.dir/src/vlog_is_on.cc.o
+[ 22%] Built target glog_internal
+[ 25%] Generating CMakeFiles/glog.cc
+[ 27%] Building CXX object CMakeFiles/glog.dir/CMakeFiles/glog.cc.o
+[ 30%] Linking CXX shared library libglog.so
+[ 30%] Built target glog
+[ 32%] Building CXX object CMakeFiles/logging_unittest.dir/src/logging_unittest.cc.o
+[ 35%] Linking CXX executable logging_unittest
+[ 35%] Built target logging_unittest
+[ 37%] Building CXX object CMakeFiles/stl_logging_unittest.dir/src/stl_logging_unittest.cc.o
+[ 40%] Linking CXX executable stl_logging_unittest
+[ 40%] Built target stl_logging_unittest
+[ 42%] Building CXX object CMakeFiles/symbolize_unittest.dir/src/symbolize_unittest.cc.o
+[ 45%] Linking CXX executable symbolize_unittest
+[ 45%] Built target symbolize_unittest
+[ 47%] Building CXX object CMakeFiles/demangle_unittest.dir/src/demangle_unittest.cc.o
+[ 50%] Linking CXX executable demangle_unittest
+[ 50%] Built target demangle_unittest
+[ 52%] Building CXX object CMakeFiles/stacktrace_unittest.dir/src/stacktrace_unittest.cc.o
+[ 55%] Linking CXX executable stacktrace_unittest
+[ 55%] Built target stacktrace_unittest
+[ 57%] Building CXX object CMakeFiles/utilities_unittest.dir/src/utilities_unittest.cc.o
+[ 60%] Linking CXX executable utilities_unittest
+[ 60%] Built target utilities_unittest
+[ 62%] Building CXX object CMakeFiles/signalhandler_unittest.dir/src/signalhandler_unittest.cc.o
+[ 65%] Linking CXX executable signalhandler_unittest
+[ 65%] Built target signalhandler_unittest
+[ 67%] Building CXX object CMakeFiles/cleanup_immediately_unittest.dir/src/cleanup_immediately_unittest.cc.o
+[ 70%] Linking CXX executable cleanup_immediately_unittest
+[ 70%] Built target cleanup_immediately_unittest
+[ 72%] Building CXX object CMakeFiles/cleanup_with_absolute_prefix_unittest.dir/src/cleanup_with_absolute_prefix_unittest.cc.o
+[ 75%] Linking CXX executable cleanup_with_absolute_prefix_unittest
+[ 75%] Built target cleanup_with_absolute_prefix_unittest
+[ 77%] Building CXX object CMakeFiles/cleanup_with_relative_prefix_unittest.dir/src/cleanup_with_relative_prefix_unittest.cc.o
+[ 80%] Linking CXX executable cleanup_with_relative_prefix_unittest
+[ 80%] Built target cleanup_with_relative_prefix_unittest
+[ 82%] Building CXX object CMakeFiles/striplog0_unittest.dir/src/striplog_unittest.cc.o
+[ 85%] Linking CXX executable striplog0_unittest
+[ 85%] Built target striplog0_unittest
+[ 87%] Building CXX object CMakeFiles/striplog2_unittest.dir/src/striplog_unittest.cc.o
+[ 90%] Linking CXX executable striplog2_unittest
+[ 90%] Built target striplog2_unittest
+[ 92%] Building CXX object CMakeFiles/striplog10_unittest.dir/src/striplog_unittest.cc.o
+[ 95%] Linking CXX executable striplog10_unittest
+[ 95%] Built target striplog10_unittest
+[ 97%] Building CXX object CMakeFiles/custom_sink_example.dir/examples/custom_sink.cc.o
+[100%] Linking CXX executable custom_sink_example
+[100%] Built target custom_sink_example
